@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clima - App Simples</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Previsão do tempo</h1>
+    </header>
+
+    <main class="container">
+      <section class="search-section">
+        <form id="city-form" class="city-form" autocomplete="off">
+          <label for="city-input" class="sr-only">Cidade</label>
+          <input id="city-input" name="city" type="text" placeholder="Digite o nome da cidade" required />
+          <button type="submit">Buscar</button>
+        </form>
+        <button id="geo-btn" class="btn secondary" type="button">Usar minha localização</button>
+        <select id="history" class="btn" style="background:#0ea5e9;">
+          <option value="">Histórico de cidades</option>
+        </select>
+      </section>
+
+      <section id="feedback" class="feedback" aria-live="polite"></section>
+
+      <section id="hero" class="hero fade-in" hidden></section>
+
+
+
+      <section class="hourly" hidden>
+        <h3 class="meta">Próximas horas</h3>
+        <div id="hourly" class="scroll-x"></div>
+      </section>
+
+      <section class="daily" hidden>
+        <h3 class="meta">Próximos 5 dias</h3>
+        <div id="daily" class="grid cols-5"></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p style="color: white;">
+        Feito Por Felipe Emanuel
+      </p>
+    </footer>
+
+    <script type="module" src="../src/main.js"></script>
+  </body>
+</html>
